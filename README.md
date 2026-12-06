@@ -116,3 +116,17 @@ AI エージェントが書いたフロントエンドの変更を、PR を作�
 - 必須: Node.js 18 以上と git。テストの質の実測は Node.js 24 以上と Vitest 5、実ブラウザ検証は Playwright が要る
   （無い場合は、その段階が代替手順か「未実施」になる）
 - プロジェクトで自動有効化するときは、`enabledPlugins` に `"dokumi@hidekingerz": true` を足す
+
+### funpon
+
+fuda と tatami の操作感を揃えるためのデザインシステム（粉本）。
+画面・キー操作・設定・HUD・メニュー・文言を足すときや変えるときに使う。共有パッケージ funpon の部品で済むかを確かめ、
+design-system.md の決まりに沿わせる。新しい要素は、もう片方のアプリにも入れるかを確かめてから、決まりに書き足す。
+
+```
+/plugin install funpon@hidekingerz
+```
+
+- スキル名は `funpon:funpon`。fuda と tatami の `CLAUDE.md` から呼ばれる
+- 本体: [hidekingerz/funpon](https://github.com/hidekingerz/funpon)（MIT）。Swift パッケージの部品と、決まりの本文 `.claude/skills/funpon/design-system.md` がある
+- バージョンは固定していない。funpon の `main` が進むと、`/plugin marketplace update hidekingerz` で新しい内容が入る

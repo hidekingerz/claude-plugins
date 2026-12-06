@@ -28,6 +28,24 @@
       },
       "homepage": "https://github.com/hidekingerz/dokumi",
       "license": "MIT"
+    },
+    {
+      "name": "funpon",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hidekingerz/funpon.git",
+        "path": ".claude/skills"
+      },
+      "strict": false,
+      "skills": [
+        "./funpon"
+      ],
+      "description": "fuda と tatami の操作感を揃えるデザインシステム（粉本）。画面・キー操作・設定・HUD・メニュー・文言を足すときや変えるときに、共有パッケージ funpon の部品と design-system.md の決まりに沿っているかを確かめ、もう片方のアプリへの反映をユーザーに確かめ、決まりを書き足す。",
+      "author": {
+        "name": "hidekingerz"
+      },
+      "homepage": "https://github.com/hidekingerz/funpon",
+      "license": "MIT"
     }
   ]
 }
